@@ -1,7 +1,7 @@
 #!/usr/bin/env nextflow
 
-/* mPCRselect version 0.3.4
-Ellie E. Armstrong, Katherine A. Solari, Michael G. Campana, 2022-2024
+/* mPCRselect version 0.4.0
+Ellie E. Armstrong, Katherine A. Solari, Michael G. Campana, 2022-2026
 Stanford University, University of Southern California, and Smithsonian Institution
 
 CC0: To the extent possible under law, the Smithsonian Institution and Stanford 
